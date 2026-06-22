@@ -111,3 +111,6 @@ Desarrollo de filtros.
 Implementación de estadísticas.
 Desarrollo del menú principal.
 Pruebas y corrección de errores.
+
+Video demostrativo: https://www.youtube.com/watch?v=0pb7RKZ9tDI
+Documentación PDF: https://drive.google.com/file/d/1amZn0vuLHztfSA_oRBLveANjZ-f_bfqZ/view?usp=sharing
